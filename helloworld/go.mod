@@ -1,3 +1,3 @@
-module github.com/Rayato159/helloworld
+module github.com/nuinattapon/helloworld
 
-go 1.22.0
+go 1.27.5
